@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sömnkoll – sov bättre, vakna utvilad</title>
+    <meta name="description" content="Sömnkoll spårar din sömn via mobilen, väcker dig under lätt sömn och visar exakt hur du sov. Helt offline.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #E8E9F3; line-height: 1.6; background: linear-gradient(160deg, #0F1224 0%, #1A1F3A 50%, #2A2050 100%); min-height: 100vh; }
+        .container { max-width: 640px; margin: 0 auto; padding: 60px 20px; text-align: center; }
+        .logo { font-size: 64px; margin-bottom: 16px; }
+        h1 { font-size: 36px; color: #B5A8FF; margin-bottom: 8px; letter-spacing: -0.5px; }
+        .tagline { font-size: 17px; color: #C9CDE6; margin-bottom: 32px; }
+        .badge-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
+        .badge { display: inline-block; background: rgba(181, 168, 255, 0.18); color: #DDD7FF; padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: 600; }
+        .features { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 40px; text-align: left; }
+        .feature { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); border-radius: 14px; padding: 16px; }
+        .feature-emoji { font-size: 24px; margin-bottom: 6px; }
+        .feature-title { font-size: 14px; font-weight: 700; color: #FFFFFF; }
+        .feature-desc { font-size: 12px; color: #9DA2BD; }
+        .links { display: flex; flex-direction: column; gap: 12px; margin-top: 32px; }
+        .links a { display: block; padding: 14px 24px; border-radius: 14px; text-decoration: none; font-weight: 600; font-size: 15px; transition: transform 0.15s; }
+        .links a:hover { transform: translateY(-1px); }
+        .link-secondary { background: rgba(255,255,255,0.08); color: #B5A8FF; border: 1.5px solid #B5A8FF; }
+        .footer { margin-top: 48px; font-size: 12px; color: #8086A4; }
+        .footer a { color: #B5A8FF; text-decoration: none; margin: 0 6px; }
+        .footer a:hover { text-decoration: underline; }
+        @media (max-width: 480px) { .features { grid-template-columns: 1fr; } h1 { font-size: 28px; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🌙</div>
+        <h1>Sömnkoll</h1>
+        <p class="tagline">Sov bättre, vakna utvilad — helt offline</p>
+
+        <div class="badge-row">
+            <span class="badge">Inga wearables</span>
+            <span class="badge">All data lokal</span>
+            <span class="badge">Smart väckning</span>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <div class="feature-emoji">🛌</div>
+                <div class="feature-title">Sömnspårning</div>
+                <div class="feature-desc">Lägg telefonen på madrassen — accelerometern och mikrofonen mäter natten</div>
+            </div>
+            <div class="feature">
+                <div class="feature-emoji">⏰</div>
+                <div class="feature-title">Smart väckning</div>
+                <div class="feature-desc">Vi väcker dig under lätt sömn inom ditt valda fönster</div>
+            </div>
+            <div class="feature">
+                <div class="feature-emoji">🌊</div>
+                <div class="feature-title">Sömnljud</div>
+                <div class="feature-desc">Regn, hav, vit brus och fler avslappnande ljud för insomning</div>
+            </div>
+            <div class="feature">
+                <div class="feature-emoji">📊</div>
+                <div class="feature-title">Statistik</div>
+                <div class="feature-desc">Sömnfaser, total sovtid, insomningstid och trender över tid</div>
+            </div>
+        </div>
+
+        <div class="links">
+            <a href="support.html" class="link-secondary">Kontakta support</a>
+        </div>
+
+        <div class="footer">
+            <p>© 2026 Alexander Bergqvist</p>
+            <p>
+                <a href="privacy.html">Integritetspolicy</a> ·
+                <a href="terms.html">Användarvillkor</a> ·
+                <a href="support.html">Support</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
